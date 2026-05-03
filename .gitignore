@@ -1,0 +1,34 @@
+.vs/
+.vscode/
+.idea/
+
+# Build outputs
+x64/
+Debug/
+Release/
+*/x64/
+*/Debug/
+*/Release/
+
+# Visual Studio / MSBuild generated files
+*.user
+*.suo
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+*.pdb
+*.obj
+*.log
+*.recipe
+*.tlog
+*.lastbuildstate
+ipch/
+**/ipch/
+
+# Optional package / artifact folders
+packages/
+bin/
+obj/
